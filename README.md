@@ -1,6 +1,6 @@
 # 🐍 Python Learning Journey – From Basics to Data Analytics
 
-Welcome to my **Python Learning Journey!** 🚀
+Welcome to my Python Learning Journey! 🚀
 
 This repository documents my hands-on learning experience with Python, focusing on its applications in Data Analytics. I will be documenting the concepts I learn, practical exercises, and projects as I develop my Python skills.
 
@@ -18,29 +18,27 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 - Work with real-world datasets.
 - Build practical Python-based Data Analytics projects.
 
----
+## 📚 Learning Progress
 
-# 📚 Learning Progress
+### 📅 Day 1 – Introduction to Python for Data Analytics
 
-## 📅 Day 1 – Introduction to Python for Data Analytics
-
-### Topics Covered
+#### Topics Covered
 
 - Introduction to Python programming language.
 - Importance of Python in Data Analytics.
 - Applications of Python in data analysis.
 - Understanding how Python helps analyze and interpret datasets.
 
-### Applications of Python in Data Analytics
+#### Applications of Python in Data Analytics
 
-1. **Data Cleaning:** Handling missing values, duplicate records, and inconsistent data.
-2. **Data Manipulation:** Filtering, sorting, and transforming datasets.
-3. **Data Analysis:** Identifying patterns, trends, and meaningful insights.
-4. **Data Visualization:** Creating charts and graphs.
-5. **Automation:** Automating repetitive data-related tasks.
-6. **Statistical Analysis:** Performing calculations and analyzing data distributions.
+- **Data Cleaning:** Handling missing values, duplicate records, and inconsistent data.
+- **Data Manipulation:** Filtering, sorting, and transforming datasets.
+- **Data Analysis:** Identifying patterns, trends, and meaningful insights.
+- **Data Visualization:** Creating charts and graphs.
+- **Automation:** Automating repetitive data-related tasks.
+- **Statistical Analysis:** Performing calculations and analyzing data distributions.
 
-### Popular Python Libraries
+#### Popular Python Libraries
 
 | Library | Purpose |
 |---|---|
@@ -52,16 +50,16 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 
 ---
 
-## 📅 Day 2 – Python Environment Setup
+### 📅 Day 2 – Python Environment Setup
 
-### Topics Covered
+#### Topics Covered
 
 - Installed Python on my system.
 - Installed Visual Studio Code (VS Code).
 - Configured the Python development environment.
 - Explored the tools required for writing and executing Python programs.
 
-### Tools Installed
+#### Tools Installed
 
 | Tool | Purpose |
 |---|---|
@@ -72,16 +70,16 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 
 ---
 
-## 📅 Day 3 – Basic Python Programming and File Formats
+### 📅 Day 3 – Basic Python Programming and File Formats
 
-### Topics Covered
+#### Topics Covered
 
 - Basic Python programs.
 - Python syntax and program execution.
 - Introduction to Python file formats.
 - Writing and executing code in VS Code.
 
-### Exploring Python File Formats
+#### Exploring Python File Formats
 
 **1. `.py` – Python Script**
 
@@ -95,7 +93,7 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 - Supports combining code, Markdown text, and outputs.
 - Useful for data analysis, experimentation, and visualization.
 
-### Key Learnings
+#### Key Learnings
 
 - Understood the differences between `.py` and `.ipynb` files.
 - Explored how to create and execute both file formats.
@@ -105,9 +103,9 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 
 ---
 
-## 📅 Day 4 – Python Data Types
+### 📅 Day 4 – Python Data Types
 
-### Topics Covered
+#### Topics Covered
 
 **1. Basic Data Types**
 
@@ -125,7 +123,7 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 - **Set:** Stores unique elements.
 - **Dictionary:** Stores data in key-value pairs.
 
-### Practical Implementation
+#### Practical Implementation
 
 - Created variables with different data types.
 - Checked variable types using `type()`.
@@ -136,30 +134,30 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 
 ---
 
-## 📅 Day 5 – Python Operators
+### 📅 Day 5 – Python Operators
 
-### Topics Covered
+#### Topics Covered
 
-1. Arithmetic Operators (`+`, `-`, `*`, `/`, `//`, `%`, `**`)
-2. Assignment Operators (`=`, `+=`, `-=`, `*=`, `/=`)
-3. Comparison Operators (`==`, `!=`, `>`, `<`, `>=`, `<=`)
+- Arithmetic Operators (`+`, `-`, `*`, `/`, `//`, `%`, `**`)
+- Assignment Operators (`=`, `+=`, `-=`, `*=`, `/=`)
+- Comparison Operators (`==`, `!=`, `>`, `<`, `>=`, `<=`)
 
-### What I Learned
+#### What I Learned
 
 - Performing mathematical operations using Python.
 - Updating variable values using assignment operators.
 - Comparing values using comparison operators.
 - Understanding operators through practical examples.
 
-### Practice
+#### Practice
 
 Implemented basic Python programs to understand and practice different operators.
 
 ---
 
-## 📅 Day 6 – Logical Operators and Introduction to Bits
+### 📅 Day 6 – Logical Operators and Introduction to Bits
 
-### 1. Logical Operators
+#### 1. Logical Operators
 
 Logical operators combine multiple conditions and return Boolean results (`True` or `False`).
 
@@ -171,15 +169,15 @@ Logical operators combine multiple conditions and return Boolean results (`True`
 
 **AND Operator**
 
-- Returns True only when all conditions are True.
-- If any condition is False, the result is False.
+- Returns `True` only when all conditions are `True`.
+- If any condition is `False`, the result is `False`.
 
 **OR Operator**
 
-- Returns True if at least one condition is True.
-- Returns False only when all conditions are False.
+- Returns `True` if at least one condition is `True`.
+- Returns `False` only when all conditions are `False`.
 
-### 2. Introduction to Bits
+#### 2. Introduction to Bits
 
 A bit is the smallest unit of data in computing.
 
@@ -188,7 +186,7 @@ A bit is the smallest unit of data in computing.
 
 Computers represent data using binary numbers consisting of 0s and 1s.
 
-### Understanding Binary Numbers
+#### Understanding Binary Numbers
 
 | Decimal | Binary |
 |---|---|
@@ -201,7 +199,7 @@ Computers represent data using binary numbers consisting of 0s and 1s.
 | 7 | 0111 |
 | 8 | 1000 |
 
-### Key Learnings
+#### Key Learnings
 
 - Understood logical operators.
 - Practiced AND and OR operators using multiple conditions.
@@ -210,9 +208,9 @@ Computers represent data using binary numbers consisting of 0s and 1s.
 
 ---
 
-## 📅 Day 7 – Python Operators
+### 📅 Day 7 – Python Operators
 
-### 1. Bitwise Operators
+#### 1. Bitwise Operators
 
 Bitwise operators perform operations on binary representations of integers.
 
@@ -225,21 +223,21 @@ Bitwise operators perform operations on binary representations of integers.
 | `<<` | Left Shift |
 | `>>` | Right Shift |
 
-### 2. Membership Operators
+#### 2. Membership Operators
 
 Check whether an element exists in a sequence.
 
 - `in` – Returns True if an element exists.
 - `not in` – Returns True if an element does not exist.
 
-### 3. Identity Operators
+#### 3. Identity Operators
 
 Check whether two variables refer to the same object.
 
 - `is` – Returns True if both variables refer to the same object.
 - `is not` – Returns True if they refer to different objects.
 
-### Concepts Practiced
+#### Concepts Practiced
 
 - Bitwise operations using integers.
 - Checking character availability in strings.
@@ -250,9 +248,9 @@ Check whether two variables refer to the same object.
 
 ---
 
-## 📅 Day 8 – Python Operations and Conditional Statements
+### 📅 Day 8 – Python Operations and Conditional Statements
 
-### Topics Covered
+#### Topics Covered
 
 **1. Swapping Variables Using a Temporary Variable**
 
@@ -262,7 +260,9 @@ Check whether two variables refer to the same object.
 
 Using Python multiple assignment:
 
-`a, b = b, a`
+```python
+a, b = b, a
+```
 
 **3. Swapping Using Addition and Subtraction**
 
@@ -283,7 +283,7 @@ Practiced `if-else` statements using:
 - Voting eligibility based on age.
 - Exam eligibility based on fee payment and attendance.
 
-### Concepts Practiced
+#### Concepts Practiced
 
 - Variable assignment.
 - Temporary variables.
@@ -297,9 +297,9 @@ Practiced `if-else` statements using:
 
 ---
 
-## 📅 Day 9 – Python Control Statements
+### 📅 Day 9 – Python Control Statements
 
-### Topics Covered
+#### Topics Covered
 
 - `if` statement
 - `if-else` statement
@@ -307,18 +307,18 @@ Practiced `if-else` statements using:
 - Conditional operators
 - Logical operators
 
-### Practice Questions
+#### Practice Questions
 
-1. Check whether a number is positive or negative.
-2. Check whether a student has passed or failed.
-3. Check whether a number is divisible by both 3 and 5.
-4. Check whether a given year is a leap year.
-5. Check whether a number is a multiple of both 2 and 3.
-6. Calculate a student's grade based on marks.
-7. Display the month name using a month number.
-8. Check whether a character is a vowel or consonant.
+- Check whether a number is positive or negative.
+- Check whether a student has passed or failed.
+- Check whether a number is divisible by both 3 and 5.
+- Check whether a given year is a leap year.
+- Check whether a number is a multiple of both 2 and 3.
+- Calculate a student's grade based on marks.
+- Display the month name using a month number.
+- Check whether a character is a vowel or consonant.
 
-### Key Learnings
+#### Key Learnings
 
 - Understood conditional statements.
 - Practiced comparison and logical operators.
@@ -329,9 +329,9 @@ Practiced `if-else` statements using:
 
 ---
 
-## 📅 Day 10 – Python While Loop
+### 📅 Day 10 – Python While Loop
 
-### Topics Covered
+#### Topics Covered
 
 - Introduction to `while` loop.
 - Loop initialization and conditions.
@@ -341,17 +341,17 @@ Practiced `if-else` statements using:
 - Reversing a number.
 - Checking palindrome numbers.
 
-### Practice Programs
+#### Practice Programs
 
-1. Print numbers from 1 to 5 using a while loop.
-2. Print even numbers from 2 to 20.
-3. Print even numbers from 1 to 20 using a while loop.
-4. Reverse a number using a while loop.
-5. Check whether a number is a palindrome.
-6. Print even numbers using conditional statements inside a while loop.
-7. Reverse a given number (2501).
+- Print numbers from 1 to 5 using a while loop.
+- Print even numbers from 2 to 20.
+- Print even numbers from 1 to 20 using a while loop.
+- Reverse a number using a while loop.
+- Check whether a number is a palindrome.
+- Print even numbers using conditional statements inside a while loop.
+- Reverse a given number (2501).
 
-### Key Learnings
+#### Key Learnings
 
 - Understood how while loops work.
 - Learned to control loop execution using conditions.
@@ -363,9 +363,9 @@ Practiced `if-else` statements using:
 
 ---
 
-## 📅 Day 11 – Python For Loops
+### 📅 Day 11 – Python For Loops
 
-### Topics Covered
+#### Topics Covered
 
 - Printing multiplication tables.
 - Printing odd numbers in a range.
@@ -376,7 +376,7 @@ Practiced `if-else` statements using:
 - Calculating factorial using a for loop.
 - Checking whether a number is prime.
 
-### Concepts Practiced
+#### Concepts Practiced
 
 - For loops.
 - `range()` function.
@@ -388,9 +388,9 @@ Practiced `if-else` statements using:
 
 ---
 
-## 📅 Day 12 – Python Programs and Patterns
+### 📅 Day 12 – Python Programs and Patterns
 
-### Topics Covered
+#### Topics Covered
 
 - Finding prime numbers between 2 and 100.
 - Printing right-angled star patterns.
@@ -405,7 +405,7 @@ Practiced `if-else` statements using:
 - Creating and calling simple functions.
 - Adding and subtracting numbers using functions.
 
-### Concepts Practiced
+#### Concepts Practiced
 
 - Nested for loops.
 - Conditional statements.
@@ -418,13 +418,13 @@ Practiced `if-else` statements using:
 
 ---
 
-## 📅 Day 13 – Python Functions
+### 📅 Day 13 – Python Functions
 
-### Overview
+#### Overview
 
 Learned Python functions and different methods of passing arguments, along with lambda functions and recursion.
 
-### Topics Covered
+#### Topics Covered
 
 - Defining and calling functions.
 - Default arguments.
@@ -439,7 +439,7 @@ Learned Python functions and different methods of passing arguments, along with 
 - Calculating factorial using recursion.
 - Printing numbers from 1 to 5 using recursion.
 
-### Concepts Practiced
+#### Concepts Practiced
 
 - `def` keyword.
 - Function parameters and arguments.
@@ -455,20 +455,20 @@ Learned Python functions and different methods of passing arguments, along with 
 
 ---
 
-## 📅 Day 14 – Python Lists
+### 📅 Day 14 – Python Lists
 
-### Overview
+#### Overview
 
 Explored the fundamentals of Python Lists, including list creation, accessing elements, slicing, and commonly used list methods.
 
-### Topics Covered
+#### Topics Covered
 
 - Creating and printing lists.
 - Storing different data types in a list.
 - Accessing elements using positive and negative indexing.
 - List slicing.
 
-### List Methods
+#### List Methods
 
 | Method | Purpose |
 |---|---|
@@ -482,7 +482,7 @@ Explored the fundamentals of Python Lists, including list creation, accessing el
 | `clear()` | Removes all elements. |
 | `copy()` | Creates a copy of a list. |
 
-### Additional Operations
+#### Additional Operations
 
 - Using `del` to remove elements.
 - Finding maximum and minimum values using `max()` and `min()`.
@@ -493,13 +493,13 @@ Explored the fundamentals of Python Lists, including list creation, accessing el
 
 ---
 
-## 📅 Day 15 – Python Sets
+### 📅 Day 15 – Python Sets
 
-### Overview
+#### Overview
 
 Learned the basics of Sets in Python and explored how sets store unique elements.
 
-### Topics Covered
+#### Topics Covered
 
 - Creating an empty set using `set()`.
 - Creating sets using curly braces `{}`.
@@ -509,7 +509,7 @@ Learned the basics of Sets in Python and explored how sets store unique elements
 - Exploring Boolean values in sets.
 - Understanding that sets are unordered and do not support indexing.
 
-### Practical Implementation
+#### Practical Implementation
 
 Practiced creating sets with:
 
@@ -518,7 +518,7 @@ Practiced creating sets with:
 - Boolean values.
 - Duplicate elements.
 
-### Key Learnings
+#### Key Learnings
 
 - Understood the basic concept of Python Sets.
 - Learned how sets handle duplicate elements.
@@ -528,81 +528,68 @@ Practiced creating sets with:
 
 ---
 
-## 📅 Day 16 – Python Sets, Tuples & Dictionaries
+### 📅 Day 16 – Python Sets, Tuples & Dictionaries
 
-### Overview
+#### Topics Covered
 
-Learned about Python Sets, Tuples, and Dictionaries. Practiced set operations, tuple methods, built-in functions, and accessing dictionary elements using keys and values.
+**1. Python Sets**
 
-### 1. Python Sets
-
-Sets are unordered collections of unique elements. They automatically remove duplicate values.
-
-### Topics Covered
-
-- Creating sets using curly braces `{}`.
-- Performing set union operations.
-- Finding common elements using intersection.
-- Finding differences between sets.
-- Performing symmetric difference operations.
+- Creating sets and removing duplicates.
+- Set operations: union, intersection, difference, and symmetric difference.
 - Using built-in functions such as `len()`, `sum()`, `min()`, and `max()`.
 
-### Set Operations
+**2. Python Tuples**
 
-| Operation | Description |
-|---|---|
-| `union()` or `\|` | Combines elements from both sets. |
-| `intersection()` or `&` | Returns common elements. |
-| `difference()` or `-` | Returns elements present in one set but not the other. |
-| `symmetric_difference()` or `^` | Returns elements that are not common to both sets. |
+- Creating tuples and accessing elements using indexing.
+- Practicing tuple methods such as `count()` and `index()`.
+- Converting tuples into lists and vice versa.
 
-### 2. Python Tuples
+**3. Python Dictionaries**
 
-Tuples are ordered collections that allow duplicate elements. They are immutable, meaning their elements cannot be directly modified after creation.
-
-### Topics Covered
-
-- Creating empty and non-empty tuples.
-- Accessing tuple elements using indexing.
-- Using `sum()`, `min()`, `max()`, and `len()`.
-- Counting elements using `count()`.
-- Finding element positions using `index()`.
-- Converting tuples into lists.
-- Modifying a list and converting it back into a tuple.
-
-### 3. Python Dictionaries
-
-Dictionaries store data in key-value pairs. Each key is used to access its corresponding value.
-
-### Topics Covered
-
-- Creating empty dictionaries.
-- Creating dictionaries with multiple key-value pairs.
-- Storing different data types in dictionaries.
-- Accessing dictionary values using keys.
-- Using `items()` to retrieve key-value pairs.
-- Using `keys()` to retrieve dictionary keys.
-- Using `values()` to retrieve dictionary values.
+- Creating dictionaries with key-value pairs.
+- Accessing values using keys.
+- Using `keys()`, `values()`, and `items()`.
 - Iterating through dictionary elements.
 
-### Concepts Practiced
+**Learning Outcome:** Gained practical understanding of Python Sets, Tuples, and Dictionaries, including their operations, methods, and data-access techniques.
 
-- Set operations using methods and operators.
-- Built-in functions for sets and tuples.
-- Tuple indexing and element searching.
-- Tuple-to-list and list-to-tuple conversion.
-- Dictionary creation and data access.
-- Dictionary iteration using keys, values, and items.
-
-**Learning Outcome:** Gained practical understanding of Python Sets, Tuples, and Dictionaries, including their operations, built-in functions, methods, and data-access techniques.
-
-### Notebook
-
-`day16_tuples_dicts.ipynb`
+**Notebook:** `day16_tuples_dicts.ipynb`
 
 ---
 
-# 🛠️ Tools and Technologies
+### 📅 Day 17 – Python Strings and List Practice
+
+#### Topics Covered
+
+- Counting character frequency using dictionaries.
+- Counting even numbers in a list.
+- Removing duplicates using `set()`.
+- Counting vowels and words in strings.
+- Checking string palindromes.
+- Finding string length without `len()`.
+- Finding the second-highest element in a list.
+- Reading files and counting lines.
+- Copying data between files.
+- Searching for a specific word in a file.
+
+#### Concepts Practiced
+
+- Python Strings and Lists.
+- Loops and conditional statements.
+- Dictionaries and sets.
+- String methods.
+- File reading and writing.
+- Problem-solving and logical thinking.
+
+**Learning Outcome:** Improved Python programming skills through string and list exercises and gained practical experience with file handling.
+
+**Notebook:** `day17-striings.ipynb`
+
+**Note:** File-handling exercises require `sample.txt` in the working directory.
+
+---
+
+## 🛠️ Tools and Technologies
 
 | Technology | Purpose |
 |---|---|
@@ -614,7 +601,7 @@ Dictionaries store data in key-value pairs. Each key is used to access its corre
 | Matplotlib | Data visualization |
 | GitHub | Version control and documenting learning progress |
 
-# 💡 Skills I Am Developing
+## 💡 Skills I Am Developing
 
 - Python Programming
 - Data Types and Data Structures
@@ -626,8 +613,9 @@ Dictionaries store data in key-value pairs. Each key is used to access its corre
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Statistical Analysis
+- File Handling
 
-# 🚀 Future Learning Goals
+## 🚀 Future Learning Goals
 
 - Strengthen Python fundamentals.
 - Practice more Python programming problems.
@@ -640,7 +628,7 @@ Dictionaries store data in key-value pairs. Each key is used to access its corre
 - Work with real-world datasets.
 - Build Python-based Data Analytics projects.
 
-# 📈 My Learning Journey
+## 📈 My Learning Journey
 
 I believe consistent practice and hands-on projects are essential for developing strong Data Analytics skills.
 
@@ -648,14 +636,10 @@ This repository reflects my progress in learning Python and understanding how it
 
 I will continue updating this repository with daily learning notes, practical exercises, and projects as I progress.
 
-**16 Days of Learning. Countless Concepts. Continuous Improvement!** 🚀
+**17 Days of Learning. Countless Concepts. Continuous Improvement! 🚀**
 
 Thank you for visiting my repository! ❤️
-
----
 
 **Skills:** Python | Data Analytics | Jupyter Notebook | NumPy | Pandas | Matplotlib
 
 **Hashtags:** #Python #DataAnalytics #PythonForDataAnalytics #PythonLearning #DataAnalysis #LearningJourney #100DaysOfCode
-
-**Thank you for visiting my repository!** ❤️
