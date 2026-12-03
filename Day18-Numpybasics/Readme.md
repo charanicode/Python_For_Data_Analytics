@@ -1,53 +1,60 @@
-Day 18 – NumPy Basics: Installation & Arrays
+Day 18 – Introduction to NumPy & Arrays
 
 📌 Overview
 
-On Day 18 of my Python learning journey, I installed NumPy and explored its basic concepts, focusing on creating and understanding arrays.
+Today, I started learning NumPy, a popular Python library used for numerical computing. I installed NumPy and explored how to create and work with arrays.
 
-📚 Topics Covered
+📖 Topics Learned
 
 - Introduction to NumPy
-- Installing NumPy using pip
-- Importing NumPy into Python
-- Creating NumPy arrays
-- Understanding one-dimensional and multidimensional arrays
-- Basic array operations
+- Installing NumPy using "pip"
+- Importing NumPy using "import numpy as np"
+- Creating NumPy arrays using "np.array()"
+- Understanding 1D and 2D arrays
+- Checking array dimensions using "ndim"
+- Checking array shape using "shape"
 
-💻 Installation
+💻 Code Practice
 
-pip install numpy
-
-🧑‍💻 Code Practice
+1. Importing NumPy
 
 import numpy as np
 
-# Creating a 1D array
+2. Creating a 1D Array
+
 arr = np.array([10, 20, 30, 40, 50])
 print(arr)
 
-# Creating a 2D array
+3. Creating a 2D Array
+
 arr2 = np.array([[1, 2, 3],
                  [4, 5, 6]])
 print(arr2)
 
-# Checking array dimensions
-print(arr.ndim)
-print(arr2.ndim)
+4. Checking Dimensions and Shape
 
-# Checking array shape
-print(arr2.shape)
+print(arr.ndim)    
+print(arr2.ndim)   
+print(arr2.shape)  
 
-🎯 Learning Outcome
+🎯 Key Learnings
 
-- Successfully installed and imported NumPy.
-- Understood how NumPy arrays are created.
-- Learned the difference between 1D and 2D arrays.
-- Practiced checking array dimensions and shapes.
+- NumPy arrays store elements in an organized structure.
+- A 1D array represents a single sequence of elements.
+- A 2D array represents data in rows and columns.
+- "ndim" returns the number of dimensions.
+- "shape" returns the size of an array along each dimension.
 
-🚀 Next Step
+💡 What I Learned
 
-Continue exploring NumPy with array indexing, slicing, and mathematical operations.
+Understood the basics of NumPy arrays and how they differ from regular Python lists. Practiced creating arrays and exploring their dimensions and shapes.
+
+🚀 Next Steps
+
+- Array indexing and slicing
+- Array attributes
+- Mathematical operations on arrays
 
 ---
 
-Day 18 completed! Consistency is the key to progress. 💪
+Day 18/100 – Learning Python, One Step at a Time! 🐍
