@@ -1,60 +1,28 @@
-Day 18 – Introduction to NumPy & Arrays
+# Day 18 – Introduction to NumPy and Arrays
 
-📌 Overview
+## 📚 Topics Covered Today
 
-Today, I started learning NumPy, a popular Python library used for numerical computing. I installed NumPy and explored how to create and work with arrays.
+Today, I installed NumPy and learned the basics of arrays.
 
-📖 Topics Learned
+## 📝 Concepts Practiced
 
-- Introduction to NumPy
-- Installing NumPy using "pip"
-- Importing NumPy using "import numpy as np"
-- Creating NumPy arrays using "np.array()"
-- Understanding 1D and 2D arrays
-- Checking array dimensions using "ndim"
-- Checking array shape using "shape"
+### 1. Introduction to NumPy
 
-💻 Code Practice
+- Learned about NumPy.
+- Understood its importance in numerical computing.
 
-1. Importing NumPy
+### 2. Creating NumPy Arrays
 
-import numpy as np
+- Created arrays using `np.array()`.
+- Practiced 1D and 2D arrays.
 
-2. Creating a 1D Array
+## 🛠️ Technologies Used
 
-arr = np.array([10, 20, 30, 40, 50])
-print(arr)
+- Python
+- NumPy
+- VS Code
 
-3. Creating a 2D Array
+## 🎯 Learning Outcomes
 
-arr2 = np.array([[1, 2, 3],
-                 [4, 5, 6]])
-print(arr2)
-
-4. Checking Dimensions and Shape
-
-print(arr.ndim)    
-print(arr2.ndim)   
-print(arr2.shape)  
-
-🎯 Key Learnings
-
-- NumPy arrays store elements in an organized structure.
-- A 1D array represents a single sequence of elements.
-- A 2D array represents data in rows and columns.
-- "ndim" returns the number of dimensions.
-- "shape" returns the size of an array along each dimension.
-
-💡 What I Learned
-
-Understood the basics of NumPy arrays and how they differ from regular Python lists. Practiced creating arrays and exploring their dimensions and shapes.
-
-🚀 Next Steps
-
-- Array indexing and slicing
-- Array attributes
-- Mathematical operations on arrays
-
----
-
-Day 18/100 – Learning Python, One Step at a Time! 🐍
+- Installed NumPy.
+- Learned array dimensions and shape.
