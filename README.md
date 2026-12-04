@@ -1,4 +1,4 @@
-# 🐍 Python Learning Journey – From Basics to Data Analytics
+# Python Learning Journey – From Basics to Data Analytics
 
 Welcome to my Python Learning Journey! 🚀
 
@@ -40,11 +40,11 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 
 #### Popular Python Libraries
 
-| Library | Purpose |
-|---|---|
-| NumPy | Numerical computations and array operations |
-| Pandas | Data manipulation and analysis |
-| Matplotlib | Creating charts and visualizations |
+| **Library** | **Purpose**                                 |
+| ----------- | ------------------------------------------- |
+| NumPy       | Numerical computations and array operations |
+| Pandas      | Data manipulation and analysis              |
+| Matplotlib  | Creating charts and visualizations          |
 
 **Learning Outcome:** Understood the importance of Python in Data Analytics and explored its applications.
 
@@ -61,9 +61,9 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 
 #### Tools Installed
 
-| Tool | Purpose |
-|---|---|
-| Python | Programming language |
+| **Tool**           | **Purpose**                        |
+| ------------------ | ---------------------------------- |
+| Python             | Programming language               |
 | Visual Studio Code | Code editor for Python development |
 
 **Learning Outcome:** Successfully installed Python and configured VS Code to write, execute, and debug Python programs.
@@ -153,6 +153,8 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 
 Implemented basic Python programs to understand and practice different operators.
 
+**Learning Outcome:** Understood Python arithmetic, assignment, and comparison operators through practical exercises.
+
 ---
 
 ### 📅 Day 6 – Logical Operators and Introduction to Bits
@@ -161,11 +163,11 @@ Implemented basic Python programs to understand and practice different operators
 
 Logical operators combine multiple conditions and return Boolean results (`True` or `False`).
 
-| Operator | Description |
-|---|---|
-| `and` | Returns True when both conditions are True. |
-| `or` | Returns True when at least one condition is True. |
-| `not` | Reverses the Boolean result. |
+| **Operator** | **Description**                                   |
+| ------------ | ------------------------------------------------- |
+| `and`        | Returns True when both conditions are True.       |
+| `or`         | Returns True when at least one condition is True. |
+| `not`        | Reverses the Boolean result.                      |
 
 **AND Operator**
 
@@ -188,16 +190,16 @@ Computers represent data using binary numbers consisting of 0s and 1s.
 
 #### Understanding Binary Numbers
 
-| Decimal | Binary |
-|---|---|
-| 1 | 0001 |
-| 2 | 0010 |
-| 3 | 0011 |
-| 4 | 0100 |
-| 5 | 0101 |
-| 6 | 0110 |
-| 7 | 0111 |
-| 8 | 1000 |
+| **Decimal** | **Binary** |
+| ----------- | ---------- |
+| 1           | 0001       |
+| 2           | 0010       |
+| 3           | 0011       |
+| 4           | 0100       |
+| 5           | 0101       |
+| 6           | 0110       |
+| 7           | 0111       |
+| 8           | 1000       |
 
 #### Key Learnings
 
@@ -205,6 +207,8 @@ Computers represent data using binary numbers consisting of 0s and 1s.
 - Practiced AND and OR operators using multiple conditions.
 - Applied logical operators to an employee eligibility example.
 - Learned the fundamentals of bits and binary representation.
+
+**Learning Outcome:** Developed an understanding of logical operators and the basics of binary representation.
 
 ---
 
@@ -214,14 +218,14 @@ Computers represent data using binary numbers consisting of 0s and 1s.
 
 Bitwise operators perform operations on binary representations of integers.
 
-| Operator | Description |
-|---|---|
-| `&` | Bitwise AND |
-| `\|` | Bitwise OR |
-| `^` | Bitwise XOR |
-| `~` | Bitwise NOT |
-| `<<` | Left Shift |
-| `>>` | Right Shift |
+| **Operator** | **Description** |
+| ------------ | --------------- |
+| `&`          | Bitwise AND     |
+| `\|`         | Bitwise OR      |
+| `^`          | Bitwise XOR     |
+| `~`          | Bitwise NOT     |
+| `<<`         | Left Shift      |
+| `>>`         | Right Shift     |
 
 #### 2. Membership Operators
 
@@ -470,17 +474,17 @@ Explored the fundamentals of Python Lists, including list creation, accessing el
 
 #### List Methods
 
-| Method | Purpose |
-|---|---|
-| `append()` | Adds an element at the end. |
+| **Method** | **Purpose**                                |
+| ---------- | ------------------------------------------ |
+| `append()` | Adds an element at the end.                |
 | `insert()` | Inserts an element at a specific position. |
-| `extend()` | Adds multiple elements. |
-| `pop()` | Removes and returns an element. |
-| `remove()` | Removes a specified element. |
-| `count()` | Counts occurrences of an element. |
-| `index()` | Returns the index of an element. |
-| `clear()` | Removes all elements. |
-| `copy()` | Creates a copy of a list. |
+| `extend()` | Adds multiple elements.                    |
+| `pop()`    | Removes and returns an element.            |
+| `remove()` | Removes a specified element.               |
+| `count()`  | Counts occurrences of an element.          |
+| `index()`  | Returns the index of an element.           |
+| `clear()`  | Removes all elements.                      |
+| `copy()`   | Creates a copy of a list.                  |
 
 #### Additional Operations
 
@@ -589,17 +593,120 @@ Practiced creating sets with:
 
 ---
 
+### 📅 Day 18 – Introduction to NumPy and Arrays
+
+#### Overview
+
+Started learning NumPy, a Python library used for numerical computing and data analysis. Explored why NumPy arrays are useful even when Python lists are already available.
+
+#### Topics Covered
+
+**1. Introduction to NumPy**
+
+- Installed NumPy and configured the environment.
+- Understood what NumPy is and why it is used.
+- Explored the importance of NumPy in numerical computing and data analysis.
+
+**2. Python Lists vs NumPy Arrays**
+
+- Understood why NumPy arrays are preferred for numerical operations.
+- Learned that NumPy arrays are generally more memory-efficient for numerical data.
+- Explored how NumPy supports faster mathematical operations.
+- Understood how arrays make working with numerical datasets easier.
+
+**3. Creating NumPy Arrays**
+
+- Imported NumPy using `import numpy as np`.
+- Created NumPy arrays using `np.array()`.
+- Practiced creating 1D arrays.
+
+#### Tools Used
+
+- Python
+- NumPy
+- VS Code
+
+**Learning Outcome:** Successfully installed NumPy, understood the differences between Python lists and NumPy arrays, and created my first 1D NumPy array.
+
+---
+
+### 📅 Day 19 – NumPy Array Creation and Operations
+
+#### Overview
+
+Continued learning NumPy by exploring different array creation methods, array properties, dimensions, indexing, slicing, and basic operations.
+
+#### Topics Covered
+
+**1. NumPy Array Creation**
+
+- Creating arrays using `np.array()`.
+- Creating arrays filled with zeros using `np.zeros()`.
+- Creating arrays filled with ones using `np.ones()`.
+- Creating arrays with specific values using `np.full()`.
+- Creating identity matrices using `np.eye()`.
+- Generating evenly spaced values using `np.linspace()`.
+- Generating sequences using `np.arange()`.
+
+**2. Understanding Array Properties**
+
+| **Property** | **Purpose**                              |
+| ------------ | ---------------------------------------- |
+| `shape`      | Returns the dimensions of an array.      |
+| `size`       | Returns the total number of elements.    |
+| `ndim`       | Returns the number of dimensions.        |
+| `dtype`      | Returns the data type of array elements. |
+
+**3. Array Dimensions**
+
+- Understanding 1D arrays.
+- Understanding 2D arrays.
+- Identifying rows and columns in 2D arrays.
+- Checking array dimensions using `ndim`.
+- Understanding array shapes using `shape`.
+
+**4. Array Indexing and Slicing**
+
+- Accessing individual array elements.
+- Accessing specific rows and columns.
+- Extracting elements using indexing.
+- Practicing slicing operations on 2D arrays.
+
+**5. Basic Array Operations**
+
+- Performing basic mathematical operations.
+- Calculating the sum of array elements.
+- Creating arrays with specific data types.
+
+#### Concepts Practiced
+
+- `np.array()`
+- `np.zeros()`
+- `np.ones()`
+- `np.full()`
+- `np.eye()`
+- `np.linspace()`
+- `np.arange()`
+- Array indexing and slicing.
+- Array properties and dimensions.
+
+**Learning Outcome:** Gained hands-on experience creating NumPy arrays, understanding array dimensions and properties, and performing basic indexing, slicing, and numerical operations.
+
+**Notebook:** `day19_numpyPractice.ipynb`
+
+---
+
 ## 🛠️ Tools and Technologies
 
-| Technology | Purpose |
-|---|---|
-| Python | Programming language for data analysis |
-| Jupyter Notebook | Writing and executing Python code |
-| Visual Studio Code | Code editor for Python development |
-| NumPy | Numerical computations |
-| Pandas | Data manipulation and analysis |
-| Matplotlib | Data visualization |
-| GitHub | Version control and documenting learning progress |
+| **Technology**     | **Purpose**                                       |
+| ------------------ | ------------------------------------------------- |
+| Python             | Programming language for data analysis            |
+| Jupyter Notebook   | Writing and executing Python code                 |
+| Visual Studio Code | Code editor for Python development                |
+| NumPy              | Numerical computations and array operations       |
+| Pandas             | Data manipulation and analysis                    |
+| Matplotlib         | Data visualization                                |
+| GitHub             | Version control and documenting learning progress |
 
 ## 💡 Skills I Am Developing
 
@@ -609,6 +716,7 @@ Practiced creating sets with:
 - Loops and Functions
 - Problem-Solving and Logical Thinking
 - Data Manipulation
+- NumPy and Array Operations
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
 - Data Visualization
@@ -636,10 +744,11 @@ This repository reflects my progress in learning Python and understanding how it
 
 I will continue updating this repository with daily learning notes, practical exercises, and projects as I progress.
 
-**17 Days of Learning. Countless Concepts. Continuous Improvement! 🚀**
+**19 Days of Learning. Countless Concepts. Continuous Improvement! 🚀**
 
 Thank you for visiting my repository! ❤️
 
 **Skills:** Python | Data Analytics | Jupyter Notebook | NumPy | Pandas | Matplotlib
 
-**Hashtags:** #Python #DataAnalytics #PythonForDataAnalytics #PythonLearning #DataAnalysis #LearningJourney #100DaysOfCode
+**Hashtags:** #Python #DataAnalytics #PythonForDataAnalytics #PythonLearning #DataAnalysis #LearningJourney&#x20;
+
