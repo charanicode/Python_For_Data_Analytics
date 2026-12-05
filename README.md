@@ -696,6 +696,69 @@ Continued learning NumPy by exploring different array creation methods, array pr
 
 ---
 
+### 📅 Day 20 – NumPy Arrays and Operations
+
+#### Overview
+
+Continued learning NumPy by exploring array operations, aggregate functions, reshaping, sorting, random functions, and broadcasting.
+
+#### Topics Covered
+
+**1. NumPy Array Operations**
+
+- Performing addition, subtraction, and multiplication on NumPy arrays.
+- Understanding arithmetic operations between arrays.
+
+**2. Aggregate Functions**
+
+- Calculating the sum using `sum()`.
+- Finding minimum and maximum values using `min()` and `max()`.
+- Calculating the average using `mean()`.
+- Calculating standard deviation using `std()`.
+
+**3. Axis Operations**
+
+- Performing sum operations along rows using `axis=1`.
+- Performing sum operations along columns using `axis=0`.
+
+**4. Array Reshaping**
+
+- Using `flatten()` to convert a multidimensional array into a one-dimensional array.
+- Using `reshape()` to change the shape of an array.
+
+**5. Sorting Arrays**
+
+- Sorting array elements using `np.sort()`.
+
+**6. Random Module**
+
+- Generating random integers using `random.randint()`.
+- Selecting random elements using `random.choice()`.
+- Shuffling elements using `random.shuffle()`.
+
+**7. NumPy Broadcasting**
+
+- Performing arithmetic operations between an array and a scalar.
+- Understanding how NumPy applies operations to individual array elements.
+
+#### Concepts Practiced
+
+- NumPy array arithmetic operations.
+- Aggregate functions.
+- Axis-based calculations.
+- Array reshaping and flattening.
+- Array sorting.
+- Random number generation.
+- NumPy broadcasting.
+
+**Learning Outcome:** Gained hands-on experience with NumPy array operations, aggregate functions, reshaping, sorting, random functions, and broadcasting.
+
+**Notebook:** `day20_numpyarrays.ipynb`
+
+
+
+---
+
 ## 🛠️ Tools and Technologies
 
 | **Technology**     | **Purpose**                                       |
