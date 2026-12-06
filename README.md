@@ -40,11 +40,11 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 
 #### Popular Python Libraries
 
-| **Library** | **Purpose**                                 |
-| ----------- | ------------------------------------------- |
-| NumPy       | Numerical computations and array operations |
-| Pandas      | Data manipulation and analysis              |
-| Matplotlib  | Creating charts and visualizations          |
+| **Library** | **Purpose** |
+| ----------- | ----------- |
+| NumPy | Numerical computations and array operations |
+| Pandas | Data manipulation and analysis |
+| Matplotlib | Creating charts and visualizations |
 
 **Learning Outcome:** Understood the importance of Python in Data Analytics and explored its applications.
 
@@ -61,9 +61,9 @@ My goal is to understand how Python can be used to clean, manipulate, analyze, a
 
 #### Tools Installed
 
-| **Tool**           | **Purpose**                        |
-| ------------------ | ---------------------------------- |
-| Python             | Programming language               |
+| **Tool** | **Purpose** |
+| -------- | ----------- |
+| Python | Programming language |
 | Visual Studio Code | Code editor for Python development |
 
 **Learning Outcome:** Successfully installed Python and configured VS Code to write, execute, and debug Python programs.
@@ -163,11 +163,11 @@ Implemented basic Python programs to understand and practice different operators
 
 Logical operators combine multiple conditions and return Boolean results (`True` or `False`).
 
-| **Operator** | **Description**                                   |
-| ------------ | ------------------------------------------------- |
-| `and`        | Returns True when both conditions are True.       |
-| `or`         | Returns True when at least one condition is True. |
-| `not`        | Reverses the Boolean result.                      |
+| **Operator** | **Description** |
+| ------------ | --------------- |
+| `and` | Returns True when both conditions are True. |
+| `or` | Returns True when at least one condition is True. |
+| `not` | Reverses the Boolean result. |
 
 **AND Operator**
 
@@ -192,14 +192,14 @@ Computers represent data using binary numbers consisting of 0s and 1s.
 
 | **Decimal** | **Binary** |
 | ----------- | ---------- |
-| 1           | 0001       |
-| 2           | 0010       |
-| 3           | 0011       |
-| 4           | 0100       |
-| 5           | 0101       |
-| 6           | 0110       |
-| 7           | 0111       |
-| 8           | 1000       |
+| 1 | 0001 |
+| 2 | 0010 |
+| 3 | 0011 |
+| 4 | 0100 |
+| 5 | 0101 |
+| 6 | 0110 |
+| 7 | 0111 |
+| 8 | 1000 |
 
 #### Key Learnings
 
@@ -220,12 +220,12 @@ Bitwise operators perform operations on binary representations of integers.
 
 | **Operator** | **Description** |
 | ------------ | --------------- |
-| `&`          | Bitwise AND     |
-| `\|`         | Bitwise OR      |
-| `^`          | Bitwise XOR     |
-| `~`          | Bitwise NOT     |
-| `<<`         | Left Shift      |
-| `>>`         | Right Shift     |
+| `&` | Bitwise AND |
+| `\|` | Bitwise OR |
+| `^` | Bitwise XOR |
+| `~` | Bitwise NOT |
+| `<<` | Left Shift |
+| `>>` | Right Shift |
 
 #### 2. Membership Operators
 
@@ -474,17 +474,17 @@ Explored the fundamentals of Python Lists, including list creation, accessing el
 
 #### List Methods
 
-| **Method** | **Purpose**                                |
-| ---------- | ------------------------------------------ |
-| `append()` | Adds an element at the end.                |
+| **Method** | **Purpose** |
+| ---------- | ----------- |
+| `append()` | Adds an element at the end. |
 | `insert()` | Inserts an element at a specific position. |
-| `extend()` | Adds multiple elements.                    |
-| `pop()`    | Removes and returns an element.            |
-| `remove()` | Removes a specified element.               |
-| `count()`  | Counts occurrences of an element.          |
-| `index()`  | Returns the index of an element.           |
-| `clear()`  | Removes all elements.                      |
-| `copy()`   | Creates a copy of a list.                  |
+| `extend()` | Adds multiple elements. |
+| `pop()` | Removes and returns an element. |
+| `remove()` | Removes a specified element. |
+| `count()` | Counts occurrences of an element. |
+| `index()` | Returns the index of an element. |
+| `clear()` | Removes all elements. |
+| `copy()` | Creates a copy of a list. |
 
 #### Additional Operations
 
@@ -650,12 +650,12 @@ Continued learning NumPy by exploring different array creation methods, array pr
 
 **2. Understanding Array Properties**
 
-| **Property** | **Purpose**                              |
-| ------------ | ---------------------------------------- |
-| `shape`      | Returns the dimensions of an array.      |
-| `size`       | Returns the total number of elements.    |
-| `ndim`       | Returns the number of dimensions.        |
-| `dtype`      | Returns the data type of array elements. |
+| **Property** | **Purpose** |
+| ------------ | ----------- |
+| `shape` | Returns the dimensions of an array. |
+| `size` | Returns the total number of elements. |
+| `ndim` | Returns the number of dimensions. |
+| `dtype` | Returns the data type of array elements. |
 
 **3. Array Dimensions**
 
@@ -755,21 +755,62 @@ Continued learning NumPy by exploring array operations, aggregate functions, res
 
 **Notebook:** `day20_numpyarrays.ipynb`
 
+---
 
+### 📅 Day 21 – Introduction to Pandas
+
+#### Overview
+
+Started learning Pandas, an open-source Python library widely used for data manipulation and analysis. Understood what Pandas is and why it is important in Data Analytics.
+
+#### Topics Covered
+
+**1. Introduction to Pandas**
+
+- Understood what Pandas is.
+- Explored why Pandas is used in Data Analytics.
+- Learned how Pandas helps in handling structured datasets.
+- Understood its role in data cleaning, manipulation, and analysis.
+
+**2. Why Pandas is Used in Data Analysis**
+
+- **Data Reading:** Importing datasets from CSV, Excel, and other sources.
+- **Data Cleaning:** Handling missing values and duplicate records.
+- **Data Manipulation:** Filtering, sorting, and modifying datasets.
+- **Data Analysis:** Identifying patterns, trends, and useful insights.
+- **Data Exploration:** Understanding datasets through rows, columns, and summary statistics.
+
+**3. Important Pandas Data Structures**
+
+| **Data Structure** | **Description** |
+| ------------------ | --------------- |
+| Series | A one-dimensional labeled data structure. |
+| DataFrame | A two-dimensional tabular data structure with rows and columns. |
+
+#### Key Learnings
+
+- Understood the importance of Pandas in Data Analytics.
+- Explored how Pandas simplifies working with structured data.
+- Learned the basic differences between Series and DataFrames.
+- Understood how Pandas supports data cleaning and manipulation.
+
+**Learning Outcome:** Developed a basic understanding of Pandas and its importance in the Data Analytics workflow.
+
+**Next Step:** Practice creating Series and DataFrames, importing datasets, and exploring basic Pandas operations.
 
 ---
 
 ## 🛠️ Tools and Technologies
 
-| **Technology**     | **Purpose**                                       |
+| **Technology** | **Purpose** |
 | ------------------ | ------------------------------------------------- |
-| Python             | Programming language for data analysis            |
-| Jupyter Notebook   | Writing and executing Python code                 |
-| Visual Studio Code | Code editor for Python development                |
-| NumPy              | Numerical computations and array operations       |
-| Pandas             | Data manipulation and analysis                    |
-| Matplotlib         | Data visualization                                |
-| GitHub             | Version control and documenting learning progress |
+| Python | Programming language for data analysis |
+| Jupyter Notebook | Writing and executing Python code |
+| Visual Studio Code | Code editor for Python development |
+| NumPy | Numerical computations and array operations |
+| Pandas | Data manipulation and analysis |
+| Matplotlib | Data visualization |
+| GitHub | Version control and documenting learning progress |
 
 ## 💡 Skills I Am Developing
 
@@ -780,6 +821,7 @@ Continued learning NumPy by exploring array operations, aggregate functions, res
 - Problem-Solving and Logical Thinking
 - Data Manipulation
 - NumPy and Array Operations
+- Pandas Fundamentals
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
 - Data Visualization
@@ -807,11 +849,10 @@ This repository reflects my progress in learning Python and understanding how it
 
 I will continue updating this repository with daily learning notes, practical exercises, and projects as I progress.
 
-**19 Days of Learning. Countless Concepts. Continuous Improvement! 🚀**
+**21 Days of Learning. Countless Concepts. Continuous Improvement! 🚀**
 
 Thank you for visiting my repository! ❤️
 
 **Skills:** Python | Data Analytics | Jupyter Notebook | NumPy | Pandas | Matplotlib
 
-**Hashtags:** #Python #DataAnalytics #PythonForDataAnalytics #PythonLearning #DataAnalysis #LearningJourney&#x20;
-
+**Hashtags:** #Python #DataAnalytics #PythonForDataAnalytics #PythonLearning #DataAnalysis #LearningJourney
